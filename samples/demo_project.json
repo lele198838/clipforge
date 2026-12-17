@@ -1,0 +1,22 @@
+{
+  "name": "ClipForge 演示项目",
+  "fps": 30,
+  "resolution": "1920x1080",
+  "duration": 80,
+  "tracks": [
+    {"id": "v2", "name": "视频 2", "type": "v", "clips": [
+      {"id": "c1", "start": 0, "dur": 12, "name": "开场_山景.mp4"},
+      {"id": "c2", "start": 14, "dur": 20, "name": "城市延时.mp4", "sceneCut": true},
+      {"id": "c3", "start": 36, "dur": 15, "name": "产品特写.mp4"}
+    ]},
+    {"id": "v1", "name": "视频 1", "type": "v", "clips": [
+      {"id": "c4", "start": 56, "dur": 18, "name": "结尾_Logo.mp4"}
+    ]},
+    {"id": "a1", "name": "音频 1", "type": "a", "clips": [
+      {"id": "c5", "start": 0, "dur": 48, "name": "旁白_中文.wav"},
+      {"id": "c6", "start": 0, "dur": 80, "name": "背景音乐.mp3"}
+    ]},
+    {"id": "t1", "name": "字幕", "type": "t", "clips": []},
+    {"id": "f1", "name": "特效", "type": "f", "clips": []}
+  ]
+}
