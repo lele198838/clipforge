@@ -1,0 +1,7 @@
+# 可选依赖：安装后启用真实 AI 能力；不装也能以 Mock 模式运行全部接口。
+flask>=3.0                # 可选的 Web 框架（server.py 用标准库即可，无需强装）
+flask-cors>=4.0
+faster-whisper>=1.0       # 本地语音转写（推荐，中文效果好）
+PySceneDetect>=0.6        # 场景边界检测
+# openai-whisper>=20231117  # 备选转写引擎
+# torch / onnxruntime        # 视所选模型而定
